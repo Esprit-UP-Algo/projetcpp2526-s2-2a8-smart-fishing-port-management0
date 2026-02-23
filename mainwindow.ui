@@ -1,0 +1,965 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1537</width>
+    <height>712</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget {
+    background-color: qlineargradient(
+        x1:0, y1:0,
+        x2:0, y2:1,
+        stop:0 #F4F7FA,
+        stop:1 #DDE7F0
+    );
+}
+
+</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QStackedWidget" name="stackedWidget">
+    <property name="geometry">
+     <rect>
+      <x>180</x>
+      <y>0</y>
+      <width>1361</width>
+      <height>771</height>
+     </rect>
+    </property>
+    <property name="currentIndex">
+     <number>0</number>
+    </property>
+    <widget class="QWidget" name="bateaux">
+     <widget class="QGroupBox" name="groupBox">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>0</y>
+        <width>371</width>
+        <height>661</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">/* ===== GLOBAL ===== */
+QWidget {
+    background-color: #F4F7FA;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 14px;
+    color: #1E2A38;
+}
+
+/* ===== GROUP BOX ===== */
+QGroupBox {
+    background-color: #FFFFFF;
+    border: 2px solid #0A3D62;
+    border-radius: 12px;
+    margin-top: 25px;
+    font-weight: bold;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 15px;
+    padding: 5px 15px 5px 15px;
+    background-color: #0A3D62;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* ===== LABELS ===== */
+QLabel {
+    font-weight: 600;
+    color: #0A3D62;
+}
+
+/* ===== INPUT FIELDS ===== */
+QLineEdit, QComboBox, QDateEdit {
+    background-color: #FDFEFE;
+    border: 2px solid #D6E4F0;
+    border-radius: 8px;
+    padding: 6px;
+    font-size: 14px;
+}
+
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus {
+    border: 2px solid #00A8CC;
+    background-color: #FFFFFF;
+}
+
+/* ===== COMBOBOX DROPDOWN ===== */
+QComboBox QAbstractItemView {
+    border: 1px solid #0A3D62;
+    background-color: white;
+    selection-background-color: #0A3D62;
+    selection-color: white;
+}
+
+/* ===== DATE EDIT ===== */
+QDateEdit::drop-down {
+    border: none;
+}
+
+/* ===== BUTTONS ===== */
+QPushButton {
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 10px;
+}
+
+/* VALIDATE BUTTON */
+QPushButton#pushButton_46 {
+    background-color: #0A3D62;
+    color: white;
+}
+
+QPushButton#pushButton_46:hover {
+    background-color: #145DA0;
+}
+
+QPushButton#pushButton_46:pressed {
+    background-color: #0B2C48;
+}
+
+/* CANCEL BUTTON */
+QPushButton#pushButton_45 {
+    background-color: #E0E6ED;
+    color: #1E2A38;
+}
+
+QPushButton#pushButton_45:hover {
+    background-color: #C9D6E2;
+}
+
+QPushButton#pushButton_45:pressed {
+    background-color: #B0BEC5;
+}
+
+/* ===== STATUS BAR LABEL ===== */
+QLabel#label_76 {
+    background-color: #E6F7FA;
+    color: #007A8C;
+    font-weight: bold;
+    border-radius: 15px;
+    padding-left: 15px;
+}
+</string>
+      </property>
+      <property name="title">
+       <string>  ⚓  ENREGISTRER NAVIRE  </string>
+      </property>
+      <widget class="QLabel" name="label_69">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>70</y>
+         <width>131</width>
+         <height>40</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Id employer</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="lineEdit_35">
+       <property name="geometry">
+        <rect>
+         <x>155</x>
+         <y>70</y>
+         <width>200</width>
+         <height>45</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>id</string>
+       </property>
+       <property name="placeholderText">
+        <string>FISH-2025-001</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_70">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>140</y>
+         <width>131</width>
+         <height>40</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>NOM</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="lineEdit_36">
+       <property name="geometry">
+        <rect>
+         <x>155</x>
+         <y>135</y>
+         <width>200</width>
+         <height>45</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>le nom de employer</string>
+       </property>
+       <property name="placeholderText">
+        <string>BLUE MARLIN</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_71">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>200</y>
+         <width>141</width>
+         <height>40</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Prenom</string>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="lineEdit_37">
+       <property name="geometry">
+        <rect>
+         <x>155</x>
+         <y>200</y>
+         <width>200</width>
+         <height>45</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>prenom de lemployer</string>
+       </property>
+       <property name="placeholderText">
+        <string>850 TONNES</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_72">
+       <property name="geometry">
+        <rect>
+         <x>14</x>
+         <y>265</y>
+         <width>131</width>
+         <height>40</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>sexe</string>
+       </property>
+      </widget>
+      <widget class="QComboBox" name="comboBox_21">
+       <property name="geometry">
+        <rect>
+         <x>155</x>
+         <y>265</y>
+         <width>200</width>
+         <height>48</height>
+        </rect>
+       </property>
+       <item>
+        <property name="text">
+         <string>Homme</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>Femme</string>
+        </property>
+       </item>
+      </widget>
+      <widget class="QLabel" name="label_73">
+       <property name="geometry">
+        <rect>
+         <x>14</x>
+         <y>330</y>
+         <width>131</width>
+         <height>40</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Situation_familiale</string>
+       </property>
+      </widget>
+      <widget class="QComboBox" name="comboBox_22">
+       <property name="geometry">
+        <rect>
+         <x>155</x>
+         <y>330</y>
+         <width>200</width>
+         <height>48</height>
+        </rect>
+       </property>
+       <item>
+        <property name="text">
+         <string>celebataire</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>marie</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>parse</string>
+        </property>
+       </item>
+      </widget>
+      <widget class="QLabel" name="label_74">
+       <property name="geometry">
+        <rect>
+         <x>14</x>
+         <y>395</y>
+         <width>131</width>
+         <height>40</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>DATE</string>
+       </property>
+      </widget>
+      <widget class="QDateEdit" name="dateEdit_8">
+       <property name="geometry">
+        <rect>
+         <x>155</x>
+         <y>395</y>
+         <width>200</width>
+         <height>48</height>
+        </rect>
+       </property>
+       <property name="calendarPopup">
+        <bool>true</bool>
+       </property>
+       <property name="date">
+        <date>
+         <year>2025</year>
+         <month>2</month>
+         <day>12</day>
+        </date>
+       </property>
+      </widget>
+      <widget class="QLineEdit" name="lineEdit_38">
+       <property name="geometry">
+        <rect>
+         <x>155</x>
+         <y>460</y>
+         <width>200</width>
+         <height>45</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>entrer la nationalite</string>
+       </property>
+       <property name="placeholderText">
+        <string>CAPITAINE MARTIN</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="pushButton_45">
+       <property name="geometry">
+        <rect>
+         <x>25</x>
+         <y>550</y>
+         <width>160</width>
+         <height>60</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>✕  ANNULER</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="pushButton_46">
+       <property name="geometry">
+        <rect>
+         <x>195</x>
+         <y>550</y>
+         <width>160</width>
+         <height>60</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>✓  VALIDER</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_76">
+       <property name="geometry">
+        <rect>
+         <x>-5</x>
+         <y>630</y>
+         <width>381</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background: rgba(0,180,200,0.1); color: #007A8C; font-weight: 700; border: none; border-radius: 20px;</string>
+       </property>
+       <property name="text">
+        <string>🟢  SYSTÈME OPÉRATIONNEL · BASE CÔTIÈRE</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignmentFlag::AlignLeading|Qt::AlignmentFlag::AlignLeft|Qt::AlignmentFlag::AlignVCenter</set>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_75">
+       <property name="geometry">
+        <rect>
+         <x>20</x>
+         <y>460</y>
+         <width>131</width>
+         <height>40</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Nationalite</string>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QGroupBox" name="groupBox_2">
+      <property name="geometry">
+       <rect>
+        <x>380</x>
+        <y>10</y>
+        <width>961</width>
+        <height>631</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">/* ================= GLOBAL ================= */
+QWidget {
+    background-color: #F4F7FA;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 14px;
+    color: #1E2A38;
+}
+
+/* ================= GROUP BOX ================= */
+QGroupBox {
+    background-color: #FFFFFF;
+    border: 2px solid #0A3D62;
+    border-radius: 12px;
+    margin-top: 25px;
+    font-weight: bold;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 15px;
+    padding: 6px 18px;
+    background-color: #0A3D62;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* ================= SEARCH FIELD ================= */
+QLineEdit {
+    background-color: #FFFFFF;
+    border: 2px solid #D6E4F0;
+    border-radius: 10px;
+    padding: 8px;
+    font-size: 14px;
+}
+
+QLineEdit:focus {
+    border: 2px solid #00A8CC;
+}
+
+/* ================= COMBOBOX ================= */
+QComboBox {
+    background-color: #FFFFFF;
+    border: 2px solid #D6E4F0;
+    border-radius: 10px;
+    padding: 6px;
+}
+
+QComboBox:focus {
+    border: 2px solid #00A8CC;
+}
+
+QComboBox QAbstractItemView {
+    background-color: white;
+    border: 1px solid #0A3D62;
+    selection-background-color: #0A3D62;
+    selection-color: white;
+}
+
+/* ================= TABLE ================= */
+QTableWidget {
+    background-color: #FFFFFF;
+    border: 2px solid #D6E4F0;
+    border-radius: 12px;
+    gridline-color: #E6ECF2;
+    alternate-background-color: #F2F6FA;
+    selection-background-color: #0A3D62;
+    selection-color: white;
+}
+
+QHeaderView::section {
+    background-color: #0A3D62;
+    color: white;
+    padding: 6px;
+    border: none;
+    font-weight: bold;
+}
+
+/* ================= BUTTONS ================= */
+QPushButton {
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 10px;
+}
+
+/* SEARCH BUTTON */
+QPushButton#pushButton_47 {
+    background-color: #0A3D62;
+    color: white;
+}
+
+QPushButton#pushButton_47:hover {
+    background-color: #145DA0;
+}
+
+/* PDF REPORT */
+QPushButton#pushButton_48 {
+    background-color: #00A8CC;
+    color: white;
+}
+
+QPushButton#pushButton_48:hover {
+    background-color: #007A8C;
+}
+
+/* STATISTICS */
+QPushButton#pushButton_49 {
+    background-color: #145DA0;
+    color: white;
+}
+
+QPushButton#pushButton_49:hover {
+    background-color: #0B2C48;
+}
+
+/* MODIFY */
+QPushButton#pushButton_50 {
+    background-color: #F4F7FA;
+    color: #0A3D62;
+    border: 2px solid #0A3D62;
+}
+
+QPushButton#pushButton_50:hover {
+    background-color: #E0E6ED;
+}
+
+/* DELETE */
+QPushButton#pushButton_51 {
+    background-color: #C0392B;
+    color: white;
+}
+
+QPushButton#pushButton_51:hover {
+    background-color: #922B21;
+}
+
+/* ================= FILTER LABEL ================= */
+QLabel#label_77 {
+    font-weight: 800;
+    color: #007A8C;
+}
+
+/* ================= STATUS LABEL ================= */
+QLabel#label_78 {
+    background-color: #0A3D62;
+    color: white;
+    border-radius: 18px;
+    padding: 8px 15px;
+    font-weight: bold;
+}
+</string>
+      </property>
+      <property name="title">
+       <string>  🐟  CENTRE DE COMMANDEMENT FLOTTE  </string>
+      </property>
+      <widget class="QLineEdit" name="lineEdit_39">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>30</y>
+         <width>320</width>
+         <height>55</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Recherche par id</string>
+       </property>
+       <property name="placeholderText">
+        <string>🔍  RECHERCHER PAR IMMATRICULATION OU NOM...</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="pushButton_47">
+       <property name="geometry">
+        <rect>
+         <x>330</x>
+         <y>30</y>
+         <width>200</width>
+         <height>55</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>🔍  LANCER RECHERCHE</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_77">
+       <property name="geometry">
+        <rect>
+         <x>550</x>
+         <y>30</y>
+         <width>121</width>
+         <height>55</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background: transparent; font-weight: 800; color: #007A8C; font-size: 14px;</string>
+       </property>
+       <property name="text">
+        <string>📊  FILTRER PAR</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignmentFlag::AlignLeading|Qt::AlignmentFlag::AlignLeft|Qt::AlignmentFlag::AlignVCenter</set>
+       </property>
+      </widget>
+      <widget class="QComboBox" name="comboBox_23">
+       <property name="geometry">
+        <rect>
+         <x>670</x>
+         <y>30</y>
+         <width>260</width>
+         <height>55</height>
+        </rect>
+       </property>
+       <item>
+        <property name="text">
+         <string>🔤 NOM A → Z</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>🔤 NOM Z → A</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>📅 Date</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>🎣 Nationalite</string>
+        </property>
+       </item>
+      </widget>
+      <widget class="QTableWidget" name="tableWidget_7">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>90</y>
+         <width>930</width>
+         <height>400</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">/* ================= GLOBAL ================= */
+QWidget {
+    background-color: #F8FAFC;
+    font-family: &quot;Segoe UI&quot;;
+    font-size: 14px;
+    color: #1F2933;
+}
+
+/* ================= GROUP BOX ================= */
+QGroupBox {
+    background-color: #FFFFFF;
+    border: 1px solid #D9E2EC;
+    border-radius: 8px;
+    margin-top: 22px;
+    font-weight: 600;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 14px;
+    padding: 4px 12px;
+    background-color: #102A43;
+    color: white;
+    border-radius: 6px;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+/* ================= LABELS ================= */
+QLabel {
+    color: #334E68;
+    font-weight: 500;
+}
+
+/* ================= INPUTS ================= */
+QLineEdit,
+QComboBox,
+QDateEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #CBD2D9;
+    border-radius: 6px;
+    padding: 6px;
+}
+
+QLineEdit:focus,
+QComboBox:focus,
+QDateEdit:focus {
+    border: 1px solid #334E68;
+}
+
+/* Dropdown list */
+QComboBox QAbstractItemView {
+    background-color: #FFFFFF;
+    border: 1px solid #CBD2D9;
+    selection-background-color: #102A43;
+    selection-color: white;
+}
+
+/* ================= TABLE ================= */
+QTableWidget {
+    background-color: #FFFFFF;
+    border: 1px solid #D9E2EC;
+    border-radius: 8px;
+    gridline-color: #E4E7EB;
+    alternate-background-color: #F1F5F9;
+    selection-background-color: #102A43;
+    selection-color: white;
+}
+
+QHeaderView::section {
+    background-color: #102A43;
+    color: white;
+    padding: 6px;
+    border: none;
+    font-weight: 600;
+}
+
+/* ================= BUTTONS ================= */
+QPushButton {
+    border-radius: 6px;
+    padding: 8px;
+    font-weight: 600;
+}
+
+/* PRIMARY ACTION */
+QPushButton#pushButton_46,
+QPushButton#pushButton_47 {
+    background-color: #102A43;
+    color: white;
+}
+
+QPushButton#pushButton_46:hover,
+QPushButton#pushButton_47:hover {
+    background-color: #243B53;
+}
+
+/* SECONDARY ACTION */
+QPushButton#pushButton_45,
+QPushButton#pushButton_50 {
+    background-color: #FFFFFF;
+    color: #102A43;
+    border: 1px solid #CBD2D9;
+}
+
+QPushButton#pushButton_45:hover,
+QPushButton#pushButton_50:hover {
+    background-color: #F1F5F9;
+}
+
+/* INFO BUTTONS */
+QPushButton#pushButton_48,
+QPushButton#pushButton_49 {
+    background-color: #334E68;
+    color: white;
+}
+
+QPushButton#pushButton_48:hover,
+QPushButton#pushButton_49:hover {
+    background-color: #243B53;
+}
+
+/* DELETE BUTTON */
+QPushButton#pushButton_51 {
+    background-color: #7B1E1E;
+    color: white;
+}
+
+QPushButton#pushButton_51:hover {
+    background-color: #5C1515;
+}
+
+/* ================= STATUS LABEL ================= */
+QLabel#label_76,
+QLabel#label_78 {
+    background-color: #102A43;
+    color: white;
+    border-radius: 12px;
+    padding-left: 12px;
+    font-weight: 600;
+}
+</string>
+       </property>
+       <property name="alternatingRowColors">
+        <bool>true</bool>
+       </property>
+       <property name="selectionBehavior">
+        <enum>QAbstractItemView::SelectionBehavior::SelectRows</enum>
+       </property>
+       <property name="sortingEnabled">
+        <bool>true</bool>
+       </property>
+       <attribute name="horizontalHeaderStretchLastSection">
+        <bool>true</bool>
+       </attribute>
+       <attribute name="verticalHeaderVisible">
+        <bool>false</bool>
+       </attribute>
+       <column>
+        <property name="text">
+         <string>id employer</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>NOM</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Prenom</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Sexe</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>situation familiale</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>Date</string>
+        </property>
+       </column>
+       <column>
+        <property name="text">
+         <string>nationalite</string>
+        </property>
+       </column>
+      </widget>
+      <widget class="QPushButton" name="pushButton_48">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>510</y>
+         <width>180</width>
+         <height>65</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>RAPPORT PDF</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="pushButton_49">
+       <property name="geometry">
+        <rect>
+         <x>200</x>
+         <y>510</y>
+         <width>231</width>
+         <height>65</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>📊  ANALYSE STATISTIQUES</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="pushButton_50">
+       <property name="geometry">
+        <rect>
+         <x>550</x>
+         <y>510</y>
+         <width>201</width>
+         <height>65</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>MODIFIER</string>
+       </property>
+      </widget>
+      <widget class="QPushButton" name="pushButton_51">
+       <property name="geometry">
+        <rect>
+         <x>760</x>
+         <y>510</y>
+         <width>180</width>
+         <height>65</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>SUPPRIMER</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_78">
+       <property name="geometry">
+        <rect>
+         <x>400</x>
+         <y>680</y>
+         <width>311</width>
+         <height>35</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background: #0E4C5E; color: white; border-radius: 20px; padding: 8px; font-weight: bold; font-size: 13px;</string>
+       </property>
+       <property name="text">
+        <string>🐟  24 NAVIRES ACTIFS · 3 EN MAINTENANCE</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignmentFlag::AlignLeading|Qt::AlignmentFlag::AlignLeft|Qt::AlignmentFlag::AlignVCenter</set>
+       </property>
+      </widget>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="page_4"/>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1537</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
+
